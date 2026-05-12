@@ -3,12 +3,12 @@ import javax.swing.JOptionPane;
 public class calculadora {
     protected double resultado;
 public static void main(String[]args){
-    String elegir = JOptionPane.showInputDialog("seleccione la operacion : /n " +
-        "1=suma /n " + 
-        "2=resta /n " +
-        " 3=multiplicacion /n " +
-        "4=division /n " +
-        "5=promedio /n " 
+    String elegir = JOptionPane.showInputDialog("seleccione la operacion : \n " +
+        "1=suma \n " + 
+        "2=resta \n " +
+        " 3=multiplicacion \n " +
+        "4=division \n " +
+        "5=promedio \n " 
 ); 
 
 String mensaje_1 = JOptionPane.showInputDialog("ingrese un el primer numero : ");
